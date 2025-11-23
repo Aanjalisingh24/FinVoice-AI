@@ -109,7 +109,7 @@ FinVoice-AI/
 
 ##  Installation Guide
 
-### 1️⃣ Clone the repository
+###  Clone the repository
 ```bash
 git clone https://github.com/your-username/FinVoice-AI.git
 cd FinVoice-AI
@@ -151,7 +151,7 @@ npm start
 
 ---
 
-## 🎨 Frontend Setup
+##  Frontend Setup
 
 ```bash
 cd frontend
@@ -204,7 +204,7 @@ npm run dev
 ---
 
 ##  Demo (Add Link)
-📍 Add video demo link here  
+ Add video demo link here  
 ```
 https://drive.google.com/file/d/1uvNVV0MhVDvLQ5r11wQGqBiY3s47UGrb/view?usp=sharing
 ```
